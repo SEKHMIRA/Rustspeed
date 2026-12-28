@@ -1,0 +1,6 @@
+{
+  "name": "RustSpeed",
+  "description": "Outil de benchmarking pour mesurer le temps d'exécution, comparer plusieurs algorithmes, analyser l'empreinte mémoire et générer des rapports de performances depuis une interface web ou CLI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
